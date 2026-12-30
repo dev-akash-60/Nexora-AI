@@ -78,7 +78,7 @@ function VoiceOrb({ state, onToggle }) {
                 disabled={connecting}
             >
                 <motion.img
-                    src="/images/nexora-ai-avatar.png"
+                    src="https://i.pinimg.com/736x/d6/c6/d4/d6c6d442b64247562cf86b33cfb679ab.jpg"
                     alt="Nexora AI female assistant"
                     className="ai-avatar-image"
                     draggable="false"
